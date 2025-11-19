@@ -1,0 +1,180 @@
+*{
+    box-sizing: border-box;
+}
+
+/* header */
+
+.header{
+    max-width: 1920px;
+}
+
+.header__container{
+    max-width: 1110px;
+    margin: auto;
+    padding-top: 34px;
+    padding-bottom: 34px;
+    border: 1px solid lavender;
+    display: flex;
+    align-items: center;
+}
+
+.header__logo{
+    margin-right: 80px;
+}
+
+.header__search{
+    margin-left: auto;
+    background-color: transparent;
+    border: none;
+}
+
+.header__list{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    gap: 58px;
+}
+
+.header__link{
+    text-decoration: none;
+    font-size: 20px;
+    color: #121723;
+    cursor:pointer;
+}
+.hero {
+    max-width: 1920px;
+}
+
+.hero__container {
+    position: relative;
+    max-width: 1110px;
+    min-height: 450px;
+    margin: auto;
+    padding-top: 38px;
+    padding-bottom: 34px;
+    border: 1px solid lavender;
+    display: flex;
+    align-items: center;
+}
+
+.hero__container2{
+    max-width: 633px;
+    min-height: 201px;
+    border: 1px solid lavender;
+    display: flex;
+    flex-direction: column;
+    align-items: self-start;
+}
+
+.title__hero {
+    font-size: 60px;
+    margin: 0;
+    padding-bottom: 14px;
+   
+}
+
+.descr__hero {
+    font-size: 16px;
+    margin: 0;
+    padding-bottom: 45px;
+
+}
+
+.hero__button {
+    width: 245px;
+    height: 70px;
+    background-color: #6D31EE;
+    border: none;
+    color: white;
+    font-size: 20px;
+    border-radius: 50px;
+}
+
+.hero__img {
+    position: absolute;
+    right: 0;
+}
+.podcasts {
+max-width: 1920px;
+background-color: #D2D5DD;
+padding-top: 94px;
+padding-bottom: 94px;
+
+}
+
+.podcasts__title{
+    font-size: 48px;
+}
+
+.podcasts__container{
+    max-width: 1110px;
+    margin: auto;
+
+}
+
+
+.podcasts__list {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 20px 30px;
+}
+
+
+.podcast-card {
+display: flex;
+background: #F7F7F8;
+padding: 15px;
+border-radius: 10px;
+align-items: center;
+}
+
+
+.podcast-card__img-wrap {
+position: relative;
+width: 120px;
+height: 120px;
+flex-shrink: 0;
+}
+
+
+.podcast-card__img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+border-radius: 6px;
+}
+
+
+.podcast-card__date {
+position: absolute;
+bottom: 5px;
+left: 5px;
+background: white;
+padding: 2px 6px;
+font-size: 12px;
+border-radius: 4px;
+}
+
+
+.podcast-card__content {
+margin-left: 20px;
+}
+
+
+.podcast-card__time {
+font-size: 14px;
+margin-bottom: 5px;
+}
+
+
+.podcast-card__title {
+font-size: 20px;
+font-weight: 600;
+}
+
+
+.podcast-card__author {
+font-size: 16px;
+color: #6b6b6b;
+}
